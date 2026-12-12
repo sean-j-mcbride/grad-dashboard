@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-12",
+  "mode": "targeted",
+  "focus": {
+    "company": "Optiver",
+    "role": "Career Kickstarter: Women in Tech 2027",
+    "url": "https://grnh.se/z2pvz7s72us",
+    "closes_in_days": 29,
+    "is_rolling": false,
+    "has_live_listing": true,
+    "platform": "Optiver Campus Test",
+    "style": "Campus Software Engineer Test 2026 (EUR): ONE coding question, ~90 minutes, sat in C++, Java or Python. Ninety minutes for a single question means a long, multi-part implementation — read, plan and test, rather than sprint. Paired with Zap-N, a separate battery of short neuro-assessment games.",
+    "prep_notes": "Correctness under a long clock, not exotic algorithms. Budget the 90 minutes: ~10 reading and writing down the shape, ~55 implementing, ~25 testing and hardening. Optiver's problems skew to building a working data structure or simulating a process step by step, so practise producing a clean, complete class with the operations it asks for — and write your own edge cases, because a long question hides more of them than two short ones do.",
+    "focus_topics": [
+      "Design",
+      "Linked List",
+      "Arrays & Hashing",
+      "Stack",
+      "Math & Geometry"
+    ],
+    "topic_profile": [
+      [
+        "Array",
+        3
+      ],
+      [
+        "Linked List",
+        3
+      ],
+      [
+        "Design",
+        3
+      ],
+      [
+        "Dynamic Programming",
+        2
+      ],
+      [
+        "Queue",
+        1
+      ],
+      [
+        "Math",
+        1
+      ],
+      [
+        "String",
+        1
+      ],
+      [
+        "Hash Table",
+        1
+      ]
+    ],
+    "tagged_total": 9,
+    "evidence_thin": true,
+    "assessment": null
+  },
+  "warmup": null,
+  "problems": [
+    {
+      "name": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Medium",
+      "patterns": [
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "est_minutes": 25,
+      "url": "https://leetcode.com/problems/minimum-path-sum/",
+      "neetcode_url": "https://leetcode.com/problems/minimum-path-sum/",
+      "leetcode_url": "https://leetcode.com/problems/minimum-path-sum/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Medium",
+      "patterns": [
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "est_minutes": 25,
+      "url": "https://leetcode.com/problems/unique-paths-ii/",
+      "neetcode_url": "https://leetcode.com/problems/unique-paths-ii/",
+      "leetcode_url": "https://leetcode.com/problems/unique-paths-ii/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "neetcode_slug": "non-overlapping-intervals",
+      "topic": "Intervals",
+      "difficulty": "Medium",
+      "patterns": [
+        "intervals",
+        "sorting"
+      ],
+      "est_minutes": 25,
+      "url": "https://neetcode.io/problems/non-overlapping-intervals",
+      "neetcode_url": "https://neetcode.io/problems/non-overlapping-intervals",
+      "leetcode_url": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    }
+  ],
+  "timed_simulation": null,
+  "streak": 0,
+  "completed_count": 0,
+  "curriculum_progress": {
+    "done": 0,
+    "total": 150,
+    "current_topic": "Arrays & Hashing"
+  },
+  "notes": [
+    "Coach: `practice/state.json` is still unchanged: `completed` empty, `streak` 0 and `curriculum_cursor` 0 — 106 days since the 28 Aug start, 306 problems suggested across those 106 daily entries, and not one recorded; that stays the single most urgent thing here, ahead of everything below, and one `trackrjobs log <slug> --time <min>` after solving something is all it takes to start closing it. Trackr's sync hit the same four agent-proxy 403s again (0 fetched), so the 24 open target rows are unchanged and today's 3 new postings (IBM, Blockchain.com, GRAYCE) are all at non-target companies, so nothing opened this week that moves the plan. The nearest forward deadline is still Optiver's Career Kickstarter: Women in Tech 2027, now 29 days out (closes 10 Jan 2027) — but its `assessment_on: 2026-09-27` pin in `targets.yaml` lapsed 76 days ago and should be deleted, since the plan leans on Optiver only because it's the sole target with a non-negative deadline, not a booked test; Bloomberg's 2027 Software Engineer row is still flagged `opening_window`, now just 6 days from last year's 18 Dec opening, a seasonal echo to watch for rather than a forecast. With zero completions to justify ramping, hold at Easy/Medium-first fundamentals — Arrays & Hashing, Two Pointers, Stack — the shared style across the high-priority HackerRank targets (Morgan Stanley, Barclays, Goldman Sachs, JPMorgan), rather than drilling Optiver's thin 9-problem Design/Linked-List pool in isolation now its test window is long past. The same three pipeline items in `applications.yaml` still show no stage change: Barclays' application due 25 Sep is now 78 days overdue, and PwC's video interview and Optiver's OA, both due 27 Sep, are now 76 days overdue — worth five minutes by hand to confirm whether any actually moved and were never logged with `trackrjobs stage`.",
+    "Only 9 LeetCode problems are tagged Optiver — enough to aim with, not enough to call a pattern. The rest of today's set matches its topic mix rather than claiming it was asked.",
+    "Correctness under a long clock, not exotic algorithms. Budget the 90 minutes: ~10 reading and writing down the shape, ~55 implementing, ~25 testing and hardening. Optiver's problems skew to building a working data structure or simulating a process step by step, so practise producing a clean, complete class with the operations it asks for — and write your own edge cases, because a long question hides more of them than two short ones do."
+  ],
+  "extra_problems": [
+    {
+      "name": "Minimum Number of Refueling Stops",
+      "slug": "minimum-number-of-refueling-stops",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Hard",
+      "patterns": [
+        "Dynamic Programming",
+        "Greedy",
+        "Heap (Priority Queue)"
+      ],
+      "est_minutes": 45,
+      "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+      "neetcode_url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+      "leetcode_url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Minimum Number of Taps to Open to Water a Garden",
+      "slug": "minimum-number-of-taps-to-open-to-water-a-garden",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Hard",
+      "patterns": [
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "est_minutes": 45,
+      "url": "https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/",
+      "neetcode_url": "https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/",
+      "leetcode_url": "https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Find the Maximum Sum of Node Values",
+      "slug": "find-the-maximum-sum-of-node-values",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Hard",
+      "patterns": [
+        "Dynamic Programming",
+        "Greedy",
+        "Bit Manipulation",
+        "Tree",
+        "Sorting"
+      ],
+      "est_minutes": 45,
+      "url": "https://leetcode.com/problems/find-the-maximum-sum-of-node-values/",
+      "neetcode_url": "https://leetcode.com/problems/find-the-maximum-sum-of-node-values/",
+      "leetcode_url": "https://leetcode.com/problems/find-the-maximum-sum-of-node-values/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Remove Boxes",
+      "slug": "remove-boxes",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Hard",
+      "patterns": [
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "est_minutes": 45,
+      "url": "https://leetcode.com/problems/remove-boxes/",
+      "neetcode_url": "https://leetcode.com/problems/remove-boxes/",
+      "leetcode_url": "https://leetcode.com/problems/remove-boxes/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Length of the Longest Valid Substring",
+      "slug": "length-of-the-longest-valid-substring",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Hard",
+      "patterns": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "est_minutes": 45,
+      "url": "https://leetcode.com/problems/length-of-the-longest-valid-substring/",
+      "neetcode_url": "https://leetcode.com/problems/length-of-the-longest-valid-substring/",
+      "leetcode_url": "https://leetcode.com/problems/length-of-the-longest-valid-substring/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    },
+    {
+      "name": "Minimum Time to Make Array Sum At Most x",
+      "slug": "minimum-time-to-make-array-sum-at-most-x",
+      "neetcode_slug": "",
+      "topic": "Array",
+      "difficulty": "Hard",
+      "patterns": [
+        "Dynamic Programming",
+        "Sorting"
+      ],
+      "est_minutes": 45,
+      "url": "https://leetcode.com/problems/minimum-time-to-make-array-sum-at-most-x/",
+      "neetcode_url": "https://leetcode.com/problems/minimum-time-to-make-array-sum-at-most-x/",
+      "leetcode_url": "https://leetcode.com/problems/minimum-time-to-make-array-sum-at-most-x/",
+      "leetcode_premium": false,
+      "free_url": "",
+      "why": "matches Optiver's topic mix"
+    }
+  ],
+  "assessment": null,
+  "markdown": "### Practice — 2026-12-12\n**Focus job:** Optiver — Career Kickstarter: Women in Tech 2027 (closes in 29 d). Assessment: Optiver Campus Test — Campus Software Engineer Test 2026 (EUR): ONE coding question, ~90 minutes, sat in C++, Java or Python. Ninety minutes for a single question means a long, multi-part implementation — read, plan and test, rather than sprint. Paired with Zap-N, a separate battery of short neuro-assessment games.\n- [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) · Medium · Array · ~25 min · matches Optiver's topic mix\n- [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) · Medium · Array · ~25 min · matches Optiver's topic mix\n- [Non-overlapping Intervals](https://neetcode.io/problems/non-overlapping-intervals) · Medium · Intervals · ~25 min · matches Optiver's topic mix\n- _6 more queued_ — tap **More practice** on the dashboard, or `uv run trackrjobs practice --problems 9`\n\n_Streak: 0 day(s) · NeetCode 150: 0/150 (Arrays & Hashing)_\n> Coach: `practice/state.json` is still unchanged: `completed` empty, `streak` 0 and `curriculum_cursor` 0 — 106 days since the 28 Aug start, 306 problems suggested across those 106 daily entries, and not one recorded; that stays the single most urgent thing here, ahead of everything below, and one `trackrjobs log <slug> --time <min>` after solving something is all it takes to start closing it. Trackr's sync hit the same four agent-proxy 403s again (0 fetched), so the 24 open target rows are unchanged and today's 3 new postings (IBM, Blockchain.com, GRAYCE) are all at non-target companies, so nothing opened this week that moves the plan. The nearest forward deadline is still Optiver's Career Kickstarter: Women in Tech 2027, now 29 days out (closes 10 Jan 2027) — but its `assessment_on: 2026-09-27` pin in `targets.yaml` lapsed 76 days ago and should be deleted, since the plan leans on Optiver only because it's the sole target with a non-negative deadline, not a booked test; Bloomberg's 2027 Software Engineer row is still flagged `opening_window`, now just 6 days from last year's 18 Dec opening, a seasonal echo to watch for rather than a forecast. With zero completions to justify ramping, hold at Easy/Medium-first fundamentals — Arrays & Hashing, Two Pointers, Stack — the shared style across the high-priority HackerRank targets (Morgan Stanley, Barclays, Goldman Sachs, JPMorgan), rather than drilling Optiver's thin 9-problem Design/Linked-List pool in isolation now its test window is long past. The same three pipeline items in `applications.yaml` still show no stage change: Barclays' application due 25 Sep is now 78 days overdue, and PwC's video interview and Optiver's OA, both due 27 Sep, are now 76 days overdue — worth five minutes by hand to confirm whether any actually moved and were never logged with `trackrjobs stage`.\n> Only 9 LeetCode problems are tagged Optiver — enough to aim with, not enough to call a pattern. The rest of today's set matches its topic mix rather than claiming it was asked.\n> Correctness under a long clock, not exotic algorithms. Budget the 90 minutes: ~10 reading and writing down the shape, ~55 implementing, ~25 testing and hardening. Optiver's problems skew to building a working data structure or simulating a process step by step, so practise producing a clean, complete class with the operations it asks for — and write your own edge cases, because a long question hides more of them than two short ones do."
+}
